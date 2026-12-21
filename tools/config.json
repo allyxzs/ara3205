@@ -1,0 +1,33 @@
+{
+ "n": 3205,
+ "name": "Blacksmithing Project Planner",
+ "function": "plans how much steel bar a blacksmithing project needs, with waste allowance and cost",
+ "palette": "#f97316",
+ "layout": "ledger",
+ "port": 32050,
+ "defaults": [
+  12.0,
+  0.35,
+  8.0,
+  14.5
+ ],
+ "result": [
+  5.0,
+  72.5,
+  4.2,
+  12.0
+ ],
+ "inputs": [
+  "Pieces to make",
+  "Material per piece (yield units)",
+  "Waste allowance (%)",
+  "Price per unit of steel bar"
+ ],
+ "outputs": [
+  "kg to buy",
+  "Material cost",
+  "Gross material (yield units)",
+  "Bench hours"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M15 45 H95 L70 62 H55 V80 H75 V92 H40 V80 H52 V62 H30 Z\" fill=\"#f97316\"/></svg>"
+}
